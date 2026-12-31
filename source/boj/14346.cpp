@@ -1,6 +1,5 @@
-// #include "atcoder/all"
-#pragma GCC optimize("O3")
-// fast float
+```
+#pragma GCC optimize("Ofast")
 
 #include <algorithm>
 #include <cmath>
@@ -9,7 +8,7 @@
 
 #pragma GCC target("avx2")
 
-using namespace std;
+    using namespace std;
 typedef long long ll;
 typedef long double ld;
 typedef pair<int, int> pii;
@@ -18,8 +17,8 @@ const ll MOD9 = 998244353;
 const ll MOD1 = (ll)1e9 + 7;
 
 const int X_SCALE = 18;
-const int Y_SCALE = 360;
-const int DP_LOOKUP = 36;
+const int Y_SCALE = 300;
+const int DP_LOOKUP = 30;
 
 int main() {
     ios_base::sync_with_stdio(false);
@@ -65,14 +64,6 @@ int main() {
                     double path_len = sqrt(double(k - j) * (k - j) / Y_SCALE / Y_SCALE + (double)1 / X_SCALE / X_SCALE);
                     double rad = 0;
                     for (int l = 0; l < islands.size(); l++) {
-                        // double island_dist_sq_1 = x * x + (y - islands[l]) * (y - islands[l]);
-                        // double island_dist_sq_2 = x_mid * x_mid + (y_mid - islands[l]) * (y_mid - islands[l]);
-                        // double island_dist_sq_3 = (x + (double)1 / X_SCALE) * (x + (double)1 / X_SCALE) + (y_pre - islands[l]) * (y_pre - islands[l]);
-                        // if (island_dist_sq_1 < 1e-12 || island_dist_sq_2 <= 1e-12 || island_dist_sq_3 <= 1e-12) {
-                        //     rad = MOD9;
-                        // } else {
-                        //     rad += 0.25 / island_dist_sq_1 + 0.5 / island_dist_sq_2 + 0.25 / island_dist_sq_3;
-                        // }
                         double island_dist_sq_1 = x * x + (y - islands[l]) * (y - islands[l]);
                         double island_dist_sq_2 = x_pre * x_pre + (y_pre - islands[l]) * (y_pre - islands[l]);
                         if (island_dist_sq_1 <= 1e-12 || island_dist_sq_2 <= 1e-12) {
@@ -91,3 +82,4 @@ int main() {
 
     return 0;
 }
+```
